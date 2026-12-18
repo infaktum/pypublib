@@ -11,7 +11,10 @@ readme = { file = "README.md", content-type = "text/markdown" }
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Heiko Sippel", email = "heiko.sippel@gmail.com" }]
-dependencies = ["lxml==6.0.4"]
+dependencies = [
+    "lxml==6.0.4",
+    "tkinterweb>=4.25.5",
+]
 
 classifiers = [
     "License :: OSI Approved :: MIT License",
@@ -23,9 +26,15 @@ classifiers = [
 
 keywords = ["epub", "epub3", "ebook", "markdown", "epub-generator"]
 
+[project.optional-dependencies]
+reader = ["tkinterweb[html,images]"]
+
 [project.urls]
 Homepage = "https://infaktum.github.io/pypublib/README.html"
 Repository = "https://github.com/infaktum/pypublib"
+
+[tool.uv]
+no-build-package = ["lxml"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

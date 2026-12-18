@@ -240,3 +240,4 @@ pip-wheel-metadata/
 /src/mobi/
 
 /epubs/
+/docs/pypi.*

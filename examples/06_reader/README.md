@@ -44,10 +44,16 @@ followed by other editable XHTML documents. It is not the authored, hierarchical
 
 ## Run
 
-Requires Python 3.10 or later with Tkinter available. From the repository root:
+Requires Python 3.10 or later with Tkinter available. Run from the repository root with uv:
 
 ```bash
-pip install -e . beautifulsoup4 tkinterweb
+uv run --extra reader python examples/06_reader/reader.py
+```
+
+With pip, use the same Python environment for installation and launch:
+
+```bash
+python -m pip install -e ".[reader]"
 python examples/06_reader/reader.py
 ```
 
